@@ -1,0 +1,144 @@
+@media (max-width: 760px) {
+  body.lawSheet:not(.immersed) #bottom {
+    display: none;
+  }
+  body.lawSheet:not(.immersed) #area {
+    margin-bottom: 43dvh;
+  }
+  body.lawSheet #panel {
+    max-height: 42dvh;
+  }
+  body.lawSheet #question {
+    padding-block: 5px;
+  }
+  body.lawSheet #question h1 {
+    display: none;
+  }
+}
+.equation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(120deg, #fbf6ec, #f2f1e5);
+  padding: 10px;
+  border-radius: 16px;
+  font: 500 25px var(--serif);
+}
+.equation button {
+  font: 500 32px var(--serif);
+  color: var(--teal);
+  display: grid;
+  height: 66px;
+  width: 27%;
+  gap: 4px;
+  padding: 0;
+}
+.equation button b {
+  font-weight: inherit;
+}
+.equation span {
+  display: block;
+  width: 42px;
+  height: 5px;
+  position: relative;
+  background: linear-gradient(90deg, #197770 var(--q), #d6dbd0 var(--q));
+  border-radius: 4px;
+}
+.equation span:before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: -2px;
+  width: 2px;
+  height: 9px;
+  background: #b77d37;
+}
+#lawEq {
+  font-size: 17px;
+  text-align: center;
+  letter-spacing: -0.4px;
+}
+#why31 {
+  min-height: 38px;
+}
+.prediction {
+  padding: 13px;
+  background: #f8f2e8;
+  border-radius: 14px;
+  display: grid;
+  gap: 10px;
+}
+.linked31 {
+  filter: drop-shadow(0 0 10px #09857c);
+}
+dialog:has(#plot31) {
+  width: min(920px, 96vw);
+}
+.chart31 {
+  display: grid;
+  grid-template-columns: minmax(0, 1.75fr) minmax(220px, 1fr);
+  gap: 22px;
+  margin: 18px 0;
+}
+.chart31 > div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+.chart31 svg {
+  width: 100%;
+  font-size: 12px;
+  fill: #2c4853;
+}
+.chart31 output,
+#strand output {
+  font-size: 21px;
+}
+.chart31 .tools31 {
+  padding: 15px;
+  background: #f8f4ec;
+  border-radius: 16px;
+}
+.chart31 table {
+  width: 100%;
+  text-align: right;
+  font-size: 12px;
+  border-spacing: 0 7px;
+}
+#table31 {
+  overflow: auto;
+  max-height: 260px;
+}
+#strand svg {
+  width: 100%;
+  font-size: 14px;
+  background: #faf6ed;
+  border-radius: 14px;
+}
+#strand rect,
+#strand ellipse {
+  transition: all 0.16s;
+}
+.challenges summary {
+  cursor: pointer;
+  min-height: 44px;
+  padding: 10px;
+}
+.challenges p {
+  margin: 10px;
+}
+@media (max-width: 720px) {
+  .chart31 {
+    display: flex;
+  }
+  #question:has([data-action='law:graph']) .row button span {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #strand rect,
+  #strand ellipse {
+    transition: none;
+  }
+}

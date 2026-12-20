@@ -1,0 +1,142 @@
+{
+  "chrome": "159.0.8154.108",
+  "perf": [
+    {
+      "count": 5,
+      "size": 4,
+      "ms50": 16.7,
+      "ms95": 16.8,
+      "longTasks": [],
+      "solver95": 1.817,
+      "zoom": "91%"
+    },
+    {
+      "count": 19,
+      "size": 18,
+      "ms50": 16.7,
+      "ms95": 16.8,
+      "longTasks": [],
+      "solver95": 0.38,
+      "zoom": "80%"
+    },
+    {
+      "count": 20,
+      "size": 19,
+      "ms50": 16.6,
+      "ms95": 16.8,
+      "longTasks": [],
+      "solver95": 0.23,
+      "zoom": "80%"
+    },
+    {
+      "count": 21,
+      "size": 20,
+      "ms50": 16.6,
+      "ms95": 16.8,
+      "longTasks": [],
+      "solver95": 0.16,
+      "zoom": "80%"
+    },
+    {
+      "count": 75,
+      "size": 50,
+      "ms50": 16.6,
+      "ms95": 16.8,
+      "longTasks": [],
+      "solver95": 0.871,
+      "zoom": "74%"
+    },
+    {
+      "count": 200,
+      "size": 200,
+      "ms50": 16.7,
+      "ms95": 33.3,
+      "longTasks": [],
+      "solver95": 6.989,
+      "zoom": "25%"
+    }
+  ],
+  "checks": {
+    "flow during drag": false,
+    "bands before blur": false,
+    "placement passive": false,
+    "manual KCL": true,
+    "drift 5": true,
+    "drift 19": true,
+    "drift 20": true,
+    "drift 21": true,
+    "drift 75": true,
+    "drift 200": true
+  },
+  "bounds": [
+    [
+      "#stage",
+      {
+        "x": 210,
+        "y": 76,
+        "width": 1156,
+        "height": 692,
+        "top": 76,
+        "right": 1366,
+        "bottom": 768,
+        "left": 210
+      },
+      "visible",
+      null,
+      null,
+      "none"
+    ],
+    [
+      "#board",
+      {
+        "x": 221.546875,
+        "y": 241.171875,
+        "width": 1132.90625,
+        "height": 443.828125,
+        "top": 241.171875,
+        "right": 1354.453125,
+        "bottom": 685,
+        "left": 221.546875
+      },
+      "hidden",
+      null,
+      null,
+      "none"
+    ],
+    [
+      "#world",
+      {
+        "x": 405.858642578125,
+        "y": 323.87774658203125,
+        "width": 709.5294189453125,
+        "height": 305.57647705078125,
+        "top": 323.87774658203125,
+        "right": 1115.3880615234375,
+        "bottom": 629.4542236328125,
+        "left": 405.858642578125
+      },
+      "visible",
+      "translate(566.5 222) scale(0.8705882352941177) translate(-510 -209)",
+      null,
+      "none"
+    ],
+    [
+      "canvas",
+      {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "clip",
+      null,
+      null,
+      "none"
+    ]
+  ],
+  "errors": []
+}

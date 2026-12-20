@@ -1,0 +1,203 @@
+.kitgroup {
+  grid-column: 1/-1;
+  border-top: 1px solid var(--edge);
+  padding: 6px;
+}
+.kitgroup button {
+  width: 48%;
+  margin: 1%;
+}
+.fold {
+  padding: 9px 11px;
+  background: #f8f5ef;
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+}
+.fold > *:not(summary),
+.resedit > * {
+  width: 100%;
+  margin-top: 7px;
+}
+.fold input {
+  max-width: 118px;
+}
+.fold label {
+  justify-content: space-between;
+}
+.fold svg {
+  width: 100%;
+}
+.resedit small {
+  display: block;
+  text-align: center;
+  color: var(--muted);
+}
+.resedit input[type='range'] {
+  height: 30px;
+}
+#device:empty {
+  display: none;
+}
+#device,
+#grade {
+  font-weight: 630;
+  color: var(--teal);
+}
+.drawer {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px;
+}
+.drawer button {
+  flex-direction: column;
+  font-size: 11px;
+  padding: 5px 1px;
+  white-space: normal;
+  background: #f8f5ef;
+}
+.drawer img {
+  width: 100%;
+  height: 32px;
+  object-fit: contain;
+  pointer-events: none;
+}
+.reader svg {
+  width: 70%;
+  display: block;
+  margin: auto;
+}
+.reader table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  font-size: 13px;
+}
+.reader p,
+.reader .row {
+  margin: 8px 0;
+}
+.reader small {
+  display: block;
+  padding: 5px;
+}
+.reader button {
+  min-height: 31px;
+  padding: 3px 6px;
+  font-size: 13px;
+}
+.reader button:disabled {
+  opacity: 0.7;
+}
+.reader i {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  display: inline-block;
+  box-shadow: inset 0 0 0 1px #0002;
+  margin-right: 5px;
+}
+.chosen,
+.drawer .chosen {
+  background: #d4ece4;
+  color: #124e49;
+}
+.stripe {
+  transition: fill 0.15s;
+  cursor: pointer;
+}
+#modal:has(.reader) {
+  max-height: 96dvh;
+  padding: 14px 20px;
+  gap: 4px;
+}
+.reader button {
+  min-height: 27px;
+}
+.reader svg {
+  width: 57%;
+}
+.reader table td {
+  padding: 0;
+}
+#exploded {
+  width: 100%;
+  background: linear-gradient(#f8f5ef, #fffdf8);
+  border-radius: 14px;
+}
+#graph {
+  position: relative;
+}
+#graph output {
+  font-size: 12px;
+}
+mark {
+  background: #d9eee8;
+  color: #154e46;
+  line-height: 2;
+}
+#bandError {
+  color: #993a28;
+}
+#panel:has([data-v3='ohms']) .resedit {
+  background: #f8f5ef;
+  padding: 10px;
+  border-radius: 12px;
+}
+#panel #readings:empty {
+  display: none;
+}
+@media (max-width: 520px) {
+  .reader button {
+    min-height: 34px;
+  }
+  .reader svg {
+    width: 58%;
+  }
+}
+.jaw {
+  transition: transform 0.16s;
+}
+.fault .physical {
+  filter: drop-shadow(0 0 5px #c95325);
+}
+.blind #readings,
+.blind #formula,
+.blind #labels,
+.blind [data-digit],
+.blind [data-status],
+.blind .lcd,
+.blind #extrema,
+.blind #graph,
+.challenge #readings,
+.challenge #device,
+.challenge #labels,
+.challenge #formula,
+.challenge #graph,
+.challenge .lcd,
+.challenge [data-status],
+.challenge [data-digit],
+.challenge [data-vector],
+.challenge .details > *:not(.row, [data-action='guide']),
+.challenge .part > g:nth-child(2) {
+  display: none;
+}
+.challenge .part[data-part='gate'] image[href*='object'] {
+  opacity: 0;
+}
+@media (max-width: 760px) {
+  .kitgroup button {
+    width: 23%;
+  }
+  .reader button {
+    font-size: 12px;
+  }
+  .reader table {
+    font-size: 11px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .stripe,
+  .jaw {
+    transition: none;
+  }
+}

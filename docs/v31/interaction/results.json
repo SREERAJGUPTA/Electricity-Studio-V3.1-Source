@@ -1,0 +1,247 @@
+{
+  "version": "159.0.8154.108",
+  "checks": {
+    "placement": "passed",
+    "parallel": "passed",
+    "interruption": "passed",
+    "renderer19": "passed",
+    "renderer20": "passed",
+    "renderer21": "passed",
+    "held": "passed",
+    "touch1024": "passed",
+    "touch390": "passed",
+    "viewport0.5": "passed",
+    "viewport1": "passed",
+    "viewport2": "passed",
+    "navigation": "passed",
+    "tablet-stress": "passed",
+    "pinch": "passed",
+    "tiny": "passed"
+  },
+  "exceptions": [],
+  "dimensions": [
+    {
+      "scale": 0.5,
+      "stage": {
+        "x": 210,
+        "y": 76,
+        "width": 2522,
+        "height": 1460
+      },
+      "board": {
+        "x": 210.21875,
+        "y": 76.15625,
+        "width": 2522,
+        "height": 1460
+      }
+    },
+    {
+      "scale": 1,
+      "stage": {
+        "x": 210,
+        "y": 76,
+        "width": 1156,
+        "height": 692
+      },
+      "board": {
+        "x": 209.546875,
+        "y": 76.171875,
+        "width": 1156,
+        "height": 692
+      }
+    },
+    {
+      "scale": 2,
+      "stage": {
+        "x": 0,
+        "y": 50,
+        "width": 683,
+        "height": 334
+      },
+      "board": {
+        "x": 0,
+        "y": 50,
+        "width": 683,
+        "height": 334
+      }
+    }
+  ],
+  "flow": [
+    {
+      "n": 19,
+      "renderer": "svg",
+      "conventional": true,
+      "electrons": true
+    },
+    {
+      "n": 20,
+      "renderer": "canvas",
+      "conventional": true,
+      "electrons": true
+    },
+    {
+      "n": 21,
+      "renderer": "canvas",
+      "conventional": true,
+      "electrons": true
+    }
+  ],
+  "lifecycle": [
+    "emulated visibility",
+    [
+      "visibilitychange",
+      true
+    ],
+    [
+      "visibilitychange",
+      false
+    ]
+  ],
+  "held": [
+    {
+      "ms": 566.4000000059605,
+      "value": 990,
+      "bands": [
+        "#ffffff",
+        "#ffffff",
+        "#834523",
+        "#d7a333",
+        "transparent"
+      ]
+    },
+    {
+      "ms": 588.8000000119209,
+      "value": 1000,
+      "bands": [
+        "#834523",
+        "#171821",
+        "#c72c22",
+        "#d7a333",
+        "transparent"
+      ]
+    },
+    {
+      "ms": 925,
+      "value": 1100,
+      "bands": [
+        "#834523",
+        "#834523",
+        "#c72c22",
+        "#d7a333",
+        "transparent"
+      ]
+    },
+    {
+      "ms": 1030.9000000059605,
+      "value": 1200,
+      "bands": [
+        "#834523",
+        "#c72c22",
+        "#c72c22",
+        "#d7a333",
+        "transparent"
+      ]
+    },
+    {
+      "ms": 1137.800000011921,
+      "value": 1300,
+      "bands": [
+        "#834523",
+        "#f08019",
+        "#c72c22",
+        "#d7a333",
+        "transparent"
+      ]
+    },
+    {
+      "ms": 1237.5,
+      "value": 1400,
+      "bands": [
+        "#834523",
+        "#f6d632",
+        "#c72c22",
+        "#d7a333",
+        "transparent"
+      ]
+    },
+    {
+      "ms": 1323.699999988079,
+      "value": 1500,
+      "bands": [
+        "#834523",
+        "#198348",
+        "#c72c22",
+        "#d7a333",
+        "transparent"
+      ]
+    },
+    {
+      "ms": 1424,
+      "value": 1600,
+      "bands": [
+        "#834523",
+        "#2364bb",
+        "#c72c22",
+        "#d7a333",
+        "transparent"
+      ]
+    },
+    {
+      "ms": 1523.4000000059605,
+      "value": 1700,
+      "bands": [
+        "#834523",
+        "#8037a1",
+        "#c72c22",
+        "#d7a333",
+        "transparent"
+      ]
+    },
+    {
+      "ms": 1621.4000000059605,
+      "value": 1800,
+      "bands": [
+        "#834523",
+        "#818790",
+        "#c72c22",
+        "#d7a333",
+        "transparent"
+      ]
+    },
+    {
+      "ms": 1720.4000000059605,
+      "value": 1900,
+      "bands": [
+        "#834523",
+        "#ffffff",
+        "#c72c22",
+        "#d7a333",
+        "transparent"
+      ]
+    },
+    {
+      "ms": 1823,
+      "value": 2000,
+      "bands": [
+        "#c72c22",
+        "#171821",
+        "#c72c22",
+        "#d7a333",
+        "transparent"
+      ]
+    }
+  ],
+  "tablet": {
+    "fps": 60.05,
+    "p95": 16.9,
+    "p50": 16.7,
+    "over25": 0,
+    "parts": 50,
+    "wires": 75,
+    "viewport": "1024 x 768, emulated on desktop Chrome"
+  },
+  "pinch": {
+    "start": 0.8068628311157227,
+    "end": 1.5643258094787598
+  }
+}

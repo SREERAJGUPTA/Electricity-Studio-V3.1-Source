@@ -1,0 +1,56 @@
+
+> test
+> tsx --test tests/*.test.ts
+
+✔ series, parallel, opening one branch, lamps (6.4219ms)
+✔ real cells, opposing and duplicate constraints (1.3212ms)
+✔ slider, loaded divider and endpoints (1.6454ms)
+✔ meter modes, inputs, hold, floating and loading (3.3093ms)
+✔ passive test stimulus, strict continuity threshold and isolation (1.4884ms)
+✔ shunt, conservation, virtual fuse trip and repair (2.9643ms)
+✔ heating, cooling, regulation, fields at 30 and 60 fps (6.8095ms)
+✔ bridge and independent fault island (0.5106ms)
+✔ all preset variants validate, solve and round-trip (66.2041ms)
+✔ starter state, reversal and branch signs (0.8228ms)
+✔ warm filament falls in current and cools after opening (40.3724ms)
+✔ trip after continuous overload, no premature replacement in model step (2.1064ms)
+✔ parallel load splitting and reversibility (0.412ms)
+✔ Ohm bench uses measured currents, voltages, targets and intercepts (12.6536ms)
+✔ SI slopes, reciprocal and separate traces, excluding AC (5.7795ms)
+✔ uniform conductor length and diameter scaling (0.215ms)
+✔ 50 Hz sine, meter modes, phase continuity, power and elapsed energy (15.7845ms)
+✔ DC + AC series superposition, true RMS versus AC-only and signed DC (2.3727ms)
+✔ Cycle integral versus independently sampled power across display rates (20.5906ms)
+✔ Numerical source boundaries, signed current, pA and virtual meter OL (3.1239ms)
+✔ Physical and ideal leads, coupled resistance, cooling and geometry independence (27.9666ms)
+✔ Thermal fuse opens inside step, instant recomputation isolates only its branch (3.8216ms)
+✔ Short pulse, cooled restart and indefinitely sustainable rated current (1.5007ms)
+✔ Conflicting ideal voltage sources, ambiguous ideal wires and finite recovery (1.0316ms)
+✔ Nonlinear AC diode load changes conduction state and blocks the negative half-cycle (19.1046ms)
+✔ Series lead with high-impedance load retains the same through current across extreme ratios (0.5496ms)
+✔ AC zero-cooling fuse locates a fractional-cycle event and preserves the other branch (2.5271ms)
+✔ Thermal response with an evolving resistor agrees with the no-cooling analytical solution (26.9741ms)
+✔ Topology and factors change after finite resistors, source reversal, switching and conductance edits (0.7682ms)
+✔ 1 kHz dynamic heating and nonlinear power versus independent refined integrations (243.0663ms)
+✔ AC-only meter retains a small ripple atop a much larger DC offset (0.9615ms)
+✔ AC sources add coherently and follow polarity (1.647ms)
+✔ legacy fixtures migrate without changes in saved data (100.4571ms)
+✔ all V3 variants, alternative answers and invalid edits (71.5282ms)
+✔ decimal band codes, tolerance and seeded persistence (0.9107ms)
+✔ mixed decade and meter loading (0.67ms)
+✔ 0.01 Ω to 1 GΩ through meter, unit shifts and current solver (8.6352ms)
+✔ nameplate series and parallel, hot rating stable from cold (90.128ms)
+✔ 8/9 second failure and isolation at 30, 60 and 120 Hz (11.9936ms)
+✔ thermal modes, geometry and sealed clips (3.3406ms)
+✔ magnet, background and signed wire superpose (1.9889ms)
+✔ motor, bell and contact persistence (3.4836ms)
+✔ piecewise LED, trip, fault and repair (3.8645ms)
+✔ equivalent resistance, energy, cost, capacity (2.1726ms)
+ℹ tests 44
+ℹ suites 0
+ℹ pass 44
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2375.5193

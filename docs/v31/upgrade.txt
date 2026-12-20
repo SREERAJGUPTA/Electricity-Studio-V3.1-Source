@@ -1,0 +1,5 @@
+
+> qa:v3
+> tsx tests/upgrade.ts
+
+Cached V3 to V3.1 with saved two-lamp scene, then offline reload OK

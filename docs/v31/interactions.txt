@@ -1,0 +1,34 @@
+
+> qa:interaction
+> tsx tests/interaction31.ts
+
+placement passed
+parallel passed
+lifecycle [
+  'emulated visibility',
+  [ 'visibilitychange', true ],
+  [ 'visibilitychange', false ]
+]
+interruption passed
+renderer19 passed
+renderer20 passed
+renderer21 passed
+held passed
+touch1024 passed
+touch390 passed
+viewport0.5 passed
+viewport1 passed
+viewport2 passed
+navigation passed
+{
+  fps: 60.05,
+  p95: 16.9,
+  p50: 16.7,
+  over25: 0,
+  parts: 50,
+  wires: 75,
+  viewport: '1024 x 768, emulated on desktop Chrome'
+}
+tablet-stress passed
+pinch passed
+tiny passed

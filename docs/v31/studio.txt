@@ -1,0 +1,7 @@
+
+> qa:studio
+> tsx tests/studio31.ts
+
+Advanced signed DC, AC, unit conversion, 50 Hz scope, phase, slow play and wire OK
+Fuse reaches 16 A²s at 1 s, reload retains open state, overload blocks replacement and corrected supply permits it
+Ohm trial, 30/60/30, both inverse targets, slope, CSV, wire, filament, return and sizes OK

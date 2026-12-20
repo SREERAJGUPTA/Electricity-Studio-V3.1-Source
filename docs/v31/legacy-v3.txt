@@ -1,0 +1,11 @@
+
+> qa:v3
+> tsx tests/upgrade.ts
+
+Cached V2 to V3.1 with saved two-lamp scene, then offline reload OK
+Keyboard slider leaves and returns to a preferred value OK
+Scrub, live A, colour change, exact 237, keyboard movement, units and extreme inputs OK
+Burnout and replacement, material swap, combined field, bell, motor and energy OK
+Touch emulation with reduced motion 1024 OK
+Touch emulation with reduced motion 390 OK
+All exported V3 fixtures imported, revealed, saved, reopened, switched views and reset.

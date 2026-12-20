@@ -1,0 +1,43 @@
+01-1.json · 41 assertions passed
+01-2.json · 42 assertions passed
+02-1.json · 72 assertions passed
+02-2.json · 73 assertions passed
+03-1.json · 56 assertions passed
+03-2.json · 56 assertions passed
+04-1.json · 42 assertions passed
+04-2.json · 42 assertions passed
+05-1.json · 42 assertions passed
+05-2.json · 72 assertions passed
+05-3.json · 72 assertions passed
+05-4.json · 73 assertions passed
+06-1.json · 43 assertions passed
+06-2.json · 42 assertions passed
+06-3.json · 44 assertions passed
+07-1.json · 42 assertions passed
+07-2.json · 42 assertions passed
+08-1.json · 42 assertions passed
+08-2.json · 42 assertions passed
+09-1.json · 41 assertions passed
+parallel.json · 74 assertions passed
+The open gap Open switch 0 · 82 assertions passed
+The open gap Closed switch 0 · 84 assertions passed
+Two bulbs In series 0 · 144 assertions passed
+Two bulbs In parallel 0 · 146 assertions passed
+A dimmer Fixed ends 0 · 112 assertions passed
+A dimmer With wiper 0 · 112 assertions passed
+Unknown resistance Unknown resistor 0 · 84 assertions passed
+Unknown resistance Filament 0 · 84 assertions passed
+Battery packs One cell 0 · 84 assertions passed
+Battery packs Aiding 0 · 144 assertions passed
+Battery packs Opposed 0 · 144 assertions passed
+Battery packs Parallel 0 · 146 assertions passed
+Meter repair Reversed 0 · 85 assertions passed
+Meter repair V in series 0 · 83 assertions passed
+Meter repair A bypass 0 · 87 assertions passed
+Power and heat Fixed voltage 0 · 84 assertions passed
+Power and heat Fixed current 0 · 84 assertions passed
+Magnetic effects Straight wire 0 · 84 assertions passed
+Magnetic effects Coil 0 · 84 assertions passed
+Dark bulb Mystery 0 · 82 assertions passed
+Dark bulb Mystery 1 · 82 assertions passed
+Dark bulb Mystery 2 · 86 assertions passed

@@ -1,0 +1,25 @@
+
+> test
+> tsx --test tests/*.test.ts
+
+✔ series, parallel, opening one branch, lamps (4.3652ms)
+✔ real cells, opposing and duplicate constraints (0.8919ms)
+✔ slider, loaded divider and endpoints (0.4837ms)
+✔ meter modes, inputs, hold, floating and loading (2.092ms)
+✔ passive test stimulus, strict continuity threshold and isolation (0.7534ms)
+✔ shunt, conservation, virtual fuse trip and repair (0.9267ms)
+✔ heating, cooling, regulation, fields at 30 and 60 fps (2.2363ms)
+✔ bridge and independent fault island (0.2829ms)
+✔ all preset variants validate, solve and round-trip (27.984ms)
+✔ starter state, reversal and branch signs (0.4105ms)
+✔ warm filament falls in current and cools after opening (5.8527ms)
+✔ trip after continuous overload, no premature replacement in model step (0.3555ms)
+✔ parallel load splitting and reversibility (0.4758ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 981.026

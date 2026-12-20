@@ -1,0 +1,37 @@
+
+> test
+> tsx --test tests/*.test.ts
+
+✔ series, parallel, opening one branch, lamps (4.6877ms)
+✔ real cells, opposing and duplicate constraints (1.026ms)
+✔ slider, loaded divider and endpoints (0.5063ms)
+✔ meter modes, inputs, hold, floating and loading (2.5559ms)
+✔ passive test stimulus, strict continuity threshold and isolation (0.789ms)
+✔ shunt, conservation, virtual fuse trip and repair (1.2842ms)
+✔ heating, cooling, regulation, fields at 30 and 60 fps (2.8048ms)
+✔ bridge and independent fault island (0.2554ms)
+✔ all preset variants validate, solve and round-trip (51.4966ms)
+✔ starter state, reversal and branch signs (0.7281ms)
+✔ warm filament falls in current and cools after opening (11.0284ms)
+✔ trip after continuous overload, no premature replacement in model step (1.1355ms)
+✔ parallel load splitting and reversibility (0.6289ms)
+✔ legacy fixtures migrate without changes in saved data (42.2486ms)
+✔ all V3 variants, alternative answers and invalid edits (55.3946ms)
+✔ decimal band codes, tolerance and seeded persistence (0.8237ms)
+✔ mixed decade and meter loading (0.3987ms)
+✔ 0.01 Ω to 1 GΩ through meter, unit shifts and current solver (6.3723ms)
+✔ nameplate series and parallel, hot rating stable from cold (27.3107ms)
+✔ 8/9 second failure and isolation at 30, 60 and 120 Hz (7.2683ms)
+✔ thermal modes, geometry and sealed clips (3.2062ms)
+✔ magnet, background and signed wire superpose (1.415ms)
+✔ motor, bell and contact persistence (1.5101ms)
+✔ piecewise LED, trip, fault and repair (3.1996ms)
+✔ equivalent resistance, energy, cost, capacity (1.0714ms)
+ℹ tests 25
+ℹ suites 0
+ℹ pass 25
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1279.3068
